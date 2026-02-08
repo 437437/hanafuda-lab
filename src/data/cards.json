@@ -1,0 +1,61 @@
+[
+  { "id": 1,  "month": 1,  "kind": "光" },
+  { "id": 2,  "month": 1,  "kind": "赤短" },
+  { "id": 3,  "month": 1,  "kind": "カス" },
+  { "id": 4,  "month": 1,  "kind": "カス" },
+
+  { "id": 5,  "month": 2,  "kind": "タネ" },
+  { "id": 6,  "month": 2,  "kind": "赤短" },
+  { "id": 7,  "month": 2,  "kind": "カス" },
+  { "id": 8,  "month": 2,  "kind": "カス" },
+
+  { "id": 9,  "month": 3,  "kind": "花見" },
+  { "id": 10, "month": 3,  "kind": "赤短" },
+  { "id": 11, "month": 3,  "kind": "カス" },
+  { "id": 12, "month": 3,  "kind": "カス" },
+
+  { "id": 13, "month": 4,  "kind": "タネ" },
+  { "id": 14, "month": 4,  "kind": "タン" },
+  { "id": 15, "month": 4,  "kind": "カス" },
+  { "id": 16, "month": 4,  "kind": "カス" },
+
+  { "id": 17, "month": 5,  "kind": "タネ" },
+  { "id": 18, "month": 5,  "kind": "タン" },
+  { "id": 19, "month": 5,  "kind": "カス" },
+  { "id": 20, "month": 5,  "kind": "カス" },
+
+  { "id": 21, "month": 6,  "kind": "蝶" },
+  { "id": 22, "month": 6,  "kind": "青短" },
+  { "id": 23, "month": 6,  "kind": "カス" },
+  { "id": 24, "month": 6,  "kind": "カス" },
+
+  { "id": 25, "month": 7,  "kind": "猪" },
+  { "id": 26, "month": 7,  "kind": "タン" },
+  { "id": 27, "month": 7,  "kind": "カス" },
+  { "id": 28, "month": 7,  "kind": "カス" },
+
+  { "id": 29, "month": 8,  "kind": "月見" },
+  { "id": 30, "month": 8,  "kind": "タネ" },
+  { "id": 31, "month": 8,  "kind": "カス" },
+  { "id": 32, "month": 8,  "kind": "カス" },
+
+  { "id": 33, "month": 9,  "kind": "盃" },
+  { "id": 34, "month": 9,  "kind": "青短" },
+  { "id": 35, "month": 9,  "kind": "カス" },
+  { "id": 36, "month": 9,  "kind": "カス" },
+
+  { "id": 37, "month": 10, "kind": "鹿" },
+  { "id": 38, "month": 10, "kind": "青短" },
+  { "id": 39, "month": 10, "kind": "カス" },
+  { "id": 40, "month": 10, "kind": "カス" },
+
+  { "id": 41, "month": 11, "kind": "雨" },
+  { "id": 42, "month": 11, "kind": "タネ" },
+  { "id": 43, "month": 11, "kind": "タン" },
+  { "id": 44, "month": 11, "kind": "カス" },
+
+  { "id": 45, "month": 12, "kind": "光" },
+  { "id": 46, "month": 12, "kind": "カス" },
+  { "id": 47, "month": 12, "kind": "カス" },
+  { "id": 48, "month": 12, "kind": "カス" }
+]
