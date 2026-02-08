@@ -56,7 +56,7 @@ export function CardRow({
               style={{
                 position: "absolute",
                 inset: 0,
-                backgroundImage: `url(/src/images/${card.id}.jpg)`,
+                backgroundImage: `url(/images/${card.id}.jpg)`,
                 backgroundSize: "cover",
                 backgroundPosition: "center"
               }}
